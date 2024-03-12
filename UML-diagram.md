@@ -86,4 +86,4 @@ De enquete zal de enquete pagina zijn en die laad de sdg's in waarop je kan klik
     │                                                     │                               
     └─────────────────────────────────────────────────────┘   
 
-https://gyazo.com/6e1417beb589cde5d355d567877d3135                            
+![image](https://github.com/yassirog/server-side-rendering-uml-diagram/assets/144006281/29b9b308-3641-422b-b5da-ac47b3dc128c)
