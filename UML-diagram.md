@@ -84,4 +84,6 @@ De enquete zal de enquete pagina zijn en die laad de sdg's in waarop je kan klik
     │                                                     │                               
     │                                                     │                               
     │                                                     │                               
-    └─────────────────────────────────────────────────────┘                               
+    └─────────────────────────────────────────────────────┘   
+
+https://gyazo.com/6e1417beb589cde5d355d567877d3135                            
